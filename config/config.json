@@ -1,0 +1,16 @@
+{
+  "detection": {
+    "confidence_threshold": 0.5,
+    "model": "yolov8n.pt"
+  },
+  "tracking": {
+    "max_distance": 50,
+    "max_age": 30
+  },
+  "alert_zones": [ 
+    {
+      "type": "rectangle",
+      "coordinates": [100, 100, 500, 400]
+    }
+  ]
+}
